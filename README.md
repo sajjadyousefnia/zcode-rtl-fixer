@@ -36,6 +36,7 @@ Fixes mixed Persian/English (bidi) rendering in the ZCode Desktop chat box with 
 
 - AppImage زکد **دست‌نخورده** می‌ماند؛ یک نسخهٔ استخراج‌شده در `~/.local/share/zcode-rtl-fixer/app` ساخته و `app.asar` آن پچ می‌شود (تزریق یک بوت‌استرپ سبک به `out/renderer/index.html`).
 - نسخهٔ اصلی همیشه به‌عنوان `app.asar.orig` نگه داشته می‌شود؛ پچ idempotent است و `--uninstall` همه‌چیز را برمی‌گرداند.
+- با تنظیم `mainLauncher: true` لانچر اصلی «ZCode» هم به نسخهٔ پچ‌شده pointer می‌شود (نسخهٔ اصلی فایل دسکتاپ در `zcode.desktop.bak-rtl` ذخیره و با `--uninstall` برگردانده می‌شود).
 - انجین با CSS (`unicode-bidi: plaintext`) جهت هر پاراگراف را بر اساس اولین حرفِ قوی تعیین می‌کند — بدون دست‌کاری محتوای چت.
 - تنظیمات در `~/.zcode/rtl-fixer/settings.json` است و هنگام پچ داخل بوت‌استرپ bake می‌شود (هر تغییر تنظیمات = یک re-patch چندثانیه‌ای).
 

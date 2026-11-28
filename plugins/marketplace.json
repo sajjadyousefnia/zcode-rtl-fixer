@@ -4,7 +4,7 @@
     {
       "name": "zcode-rtl-fixer",
       "source": "./zcode-rtl-fixer",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "description": "Persian/English mixed-text (bidi) fixer for the ZCode Desktop chat box: automatic RTL paragraphs, Persian font, RTL tables, RTL list markers; code blocks untouched.",
       "displayName": "ZCode RTL Fixer (فارسی/انگلیسی)",
       "displayName_i18n": { "fa-IR": "اصلاح راست‌چین زکد", "en-US": "ZCode RTL Fixer" },
