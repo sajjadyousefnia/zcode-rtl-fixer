@@ -1,0 +1,8 @@
+{
+  "name": "zcode-rtl-fixer",
+  "version": "0.2.0",
+  "description": "Persian/English mixed-text (bidi) fixer for the ZCode Desktop chat box: automatic RTL paragraphs, Persian font, RTL tables, RTL list markers; code blocks untouched. Includes installer/patcher, font installer and settings commands.",
+  "author": { "name": "Sajjad Yousefnia" },
+  "skills": "./skills",
+  "commands": "./commands"
+}
